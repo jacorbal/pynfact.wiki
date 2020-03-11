@@ -37,16 +37,17 @@ Tags are case insensitive.
 
 | Meta tag    | Description                              | Post | Page |
 |:-----------:|:---------------------------------------- |:----:|:----:|
-| `title`     | Title of the post                        | Yes* | Yes* |
+| `title`     | Title of the post                        | Yes† | Yes† |
 | `summary`   | A brief summary for this post            | Yes  | No   |
 | `category`  | Category where this post belongs (only 1)| Yes  | No   |
 | `tags`      | Tag list, comma separated                | Yes  | No   |
 | `author[s]` | Author or authors                        | Yes  | No   |
-| `date`      | Date of publication                      | Yes* | No   |
+| `date`      | Date of publication                      | Yes† | No   |
 | `updated`   | Modified date                            | Yes  | No   |
 | `comments`  | If comment engine is setup, allow them   | Yes  | No   |
 | `private`   | Build the post/page but not reference it | Yes  | No   |
 
+  * †: mandatory fields
 
 Not all the tags work on individual pages, as they do not require the
 chronological order, nor they have any comments, or tags, or they do not
@@ -93,10 +94,10 @@ also takes a more complex form.  General valid examples are:
   * `YYYY-MM-DD [HH[:MM[:SS]]] [TIMEZONE]`
 
 Take into consideration that the day/month fields depend on the locale
-setting:
+setting. Entering `2020-03-11` will be understood as:
 
-  * `YYYY-DD-MM` (in American locales)
-  * `YYYY-MM-DD` (in European locales)
+  * Nov 03, 2020: `YYYY-DD-MM` in American locales; and
+  * Mar 11, 2020: `YYYY-MM-DD` in European locales
 
 But you could use the date, time, and timezone fields in any order.  The
 following are also some valid formats:
@@ -136,12 +137,19 @@ year, month, date, and slug.  In that case you can add the link:
     This is [my other post](/posts/2020/03/11/my-other-post)
 
 
-**NOTE**.  In future versions, there will be an easy way to reference
-other internal posts by writing:
-  * `this [post]({file_name_of_post.md})`; or
-  * `this [post]({file_name_of_post})`.
+**NOTE**.
+In future versions, there will be an easy way to reference
+other internal posts and pages by writing:
+  * `this { linkpost file_name_of_post }{alt name}`
+  * `this { linkpage file_name_of_post }{alt name}`
 
+or, links to categories or tags:
+  * `this tag: { linktag tag-name }{alt name}`
+  * `this cat: { linkcat cat-name }{alt name}`
 
+As well of including text from other files using:
+  * `{ source media/files/lipsum.txt }`
+  * `{ source media/files/data.c }`
 
 [mdownref1]: https://sourceforge.net/p/digitalsign/wiki/markdown_syntax/
 [mdownref2]: https://www.markdownguide.org/cheat-sheet/ 
