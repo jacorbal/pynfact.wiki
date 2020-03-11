@@ -7,7 +7,7 @@ following command in any terminal:
     pip install pynfact
 
 In some systems where Python 2 is the default version, it's possible
-that the installed for Python 3 is called `pip3`.
+that the installer for Python 3 is called `pip3`.
 
 Either way, you may run `pip` by invoking `python` directly.
 
