@@ -102,7 +102,12 @@ setting. For example, entering `03-11-2020` will be understood as:
   * Mar 11, 2020: `MM-DD-YYYY` in European locales.
 
 For this, it's recommended to use the ISO 8601 standard: `YYYY-MM-DD`,
-that eliminates all ambiguity.
+that eliminates all ambiguity.  Or, you may use another ways of
+specifying the date, such as:
+
+  * `2020 11 Mar`
+  * `11 Mar 2020`
+  * `Mar 11 2020`
 
 You could use the date, time, and timezone fields in any order.  The
 following are also some valid formats:
