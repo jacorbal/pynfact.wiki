@@ -1,3 +1,7 @@
+It is recommended to read all documentation files, or to ask questions
+via the typical communication methods, but, for the impatient ones, here
+are the summary instructions to get your static blog generated.
+
 Installation
 ------------
 
