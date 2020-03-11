@@ -43,11 +43,15 @@ may run:
 Upgrading
 ---------
 
+### Using `pip`
+
 If you have installed PynFact by using `pip` and want to upgrade to
 the latest stable release, you may do it by using the option `--upgrade`
 in the `pip` command.
 
     pip install --upgrade pynfact
+
+### Directly by source
 
 In case of having used the source tarball, just repeat the installation
 process with the latest stable version.
