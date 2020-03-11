@@ -87,21 +87,23 @@ more tags will be included:
 ### On the date format
 
 The date accepts a very wide list of variants.  It doesn't need to be
-very specific, just with a format 'YYYY-MM-DD' is enough, although it
+very specific, just with a format 'MM-DD-YYYY' is enough, although it
 also takes a more complex form.  General valid examples are:
 
-  * `YYYY/MM/DD [HH[:MM[:SS]]] [TIMEZONE]`
-  * `YYYY/DD/MM [HH[:MM[:SS]]] [TIMEZONE]`
+  * `YYYY/MM/DD/YYYY [HH[:MM[:SS]]] [TIMEZONE]`
+  * `YYYY/DD/MM/YYYY [HH[:MM[:SS]]] [TIMEZONE]`
   * `YYYY-MM-DD [HH[:MM[:SS]]] [TIMEZONE]`
   * `YYYY-DD-MM [HH[:MM[:SS]]] [TIMEZONE]`
 
 Take into consideration that the day/month fields depend on the locale
 setting. For example, entering `2020-03-11` will be understood as:
 
-  * Nov  3, 2020: `YYYY-DD-MM` in American locales; and
-  * Mar 11, 2020: `YYYY-MM-DD` in European locales
+  * Nov  3, 2020: `DD-MM-YYYY` in American locales; and
+  * Mar 11, 2020: `MM-DD-YYYY` in European locales.
 
-But you could use the date, time, and timezone fields in any order.  The
+For this, it's recommended to use the ISO 8601 standard: `YYYY-MM-DD`.
+
+You could use the date, time, and timezone fields in any order.  The
 following are also some valid formats:
 
   * `[HH[:MM[:SS]]] YYYY/MM/DD [TIMEZONE]`
