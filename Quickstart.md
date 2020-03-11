@@ -14,7 +14,8 @@ Either way, you may run `pip` by invoking `python` directly.
     python3 -m pip install pynfact
 
 This will install `pynfact` to your local system.  In case of wanting
-`pynfact` available to all users, use `sudo`:
+`pynfact` available to all users, run the command as `root` or use
+`sudo`:
 
     sudo pip install pynfact
 
@@ -43,8 +44,9 @@ To generate the site, run:
 
     pynfact build
 
-Every article and page will be parsed.  A new folder named `_build` is
-created containing the deployed static code.
+Every article and page will be parsed, in this case, only the post
+`first_entry.md`.  A new folder named `_build` is created containing the
+deployed static code.
 
 In order to preview the website:
 
@@ -56,9 +58,10 @@ Send and keyboard interrupt (`^C`) to the terminal to finish the
 preview.
 
 If the site works, congratulations!, you may put aside the
-`first_entry.md` post in `articles`.  It's possible to delete it, but
-also recommended to keep it as a template.  Just change the extension to
-something that is not `.md` so it won't be generated in future builds.
+`first_entry.md` post in the `posts` directory.  It's possible to delete
+it, but also recommended to keep it as a template.  Just change the
+extension to something that is not `.md` so it won't be generated in
+future builds.
 
 
 (**NOTE:** The command line interface will change in future versions by the
