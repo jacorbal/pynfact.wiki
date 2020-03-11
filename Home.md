@@ -1,12 +1,14 @@
 Welcome to the *PynFact* wiki!
 
+![PynFact! Logo][logo]
+
 Information
 -----------
 
 PynFact is an static weblog generator with a goal of simplicity and just
 the needed features.  This project was born out of necessity, to
 generate an static web site in a very minimalistic way, and with only
-the options that are needed in order to accomplish that task.
+the options that are required in order to accomplish that task.
 
 Why this name?
 --------------
@@ -27,3 +29,18 @@ PynFact performs a small task and, therefore, there are no aspirations
 of being a huge project, but that doesn't mean that it's not going to be
 developed in an active way.  Contributors are very much appreciated and
 always welcome.
+
+If you find a bug (there are currently lots, since this is a early stage
+version), feel free to report it using the GitHub [issue tracker for this
+project][bugs].
+
+
+Check the `TODO.md` list to see if some of your suggestions are already
+there, or bring that suggestion to my attention.
+
+--
+J. A. Corbal
+
+
+[logo]: https://github.com/jacorbal/pynfact/blob/master/logo.png
+[bugs]: https://github.com/jacorbal/pynfact/issues
