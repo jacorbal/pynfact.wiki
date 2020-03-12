@@ -10,8 +10,8 @@ This variables are:
 
   * `site_copyright`: License of your content
 
-  * `author`: The author of the website.  Articles without the `author`
-    meta tag will default to this value
+  * `aite_ author`: The author of the website.  Articles without the
+    `author` meta tag will default to this value
 
   * `canonical_uri`: The final address of your site in the WWW
 
@@ -96,5 +96,6 @@ Default `config.yml` file:
     input entry, but every entry could override its value by specifying
     so in the meta tags.  (After `reStructuredText` is implemented).
 
-  * `author`: Right now is just a string, but it will allow to enter a list of
-    `authors`, comma separated.  Same for entries author(s).
+  * `site_author`: Right now is just a string, but it will allow to
+    enter a list of authors, comma separated.  Same for entries
+    `author` meta tag.
