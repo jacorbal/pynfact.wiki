@@ -27,27 +27,26 @@ e.g.:
 or,
 
     Titulo: Entrada interesante en español
-    Resumen: Aquí sí puedo escribir tildes y acentos
+    Resumen: ¡Aquí sí puedo escribir tildes!
     Fecha: 2020-03-11 23:11:11 CEST
-
 
 #### List of meta tags
 
 Tags are case insensitive.
 
-| Meta tag    | Description                              | Post | Page |
-|:-----------:|:---------------------------------------- |:----:|:----:|
-| `title`     | Title of the post                        | Yes† | Yes† |
-| `summary`   | A brief summary for this post            | Yes  | No   |
-| `category`  | Category where this post belongs (only 1)| Yes  | No   |
-| `tags`      | Tag list, comma separated                | Yes  | No   |
-| `author[s]` | Author or authors                        | Yes  | No   |
-| `date`      | Date of publication                      | Yes† | No   |
-| `updated`   | Post last modification date              | Yes  | No   |
-| `comments`  | If comment engine is setup, allow them   | Yes  | No   |
-| `private`   | Build the post/page but not reference it | Yes  | No   |
+| Meta tag    | Description                            | Post | Page |
+|:-----------:|:---------------------------------------|:----:|:----:|
+| `title`     | Title of the post                      | Yes† | Yes† |
+| `summary`   | A brief summary for this post          | Yes  | No   |
+| `category`  | Category for this post (only 1)        | Yes  | No   |
+| `tags`      | Tag list, comma separated              | Yes  | No   |
+| `author[s]` | Author or authors                      | Yes  | No   |
+| `date`      | Date of publication                    | Yes† | No   |
+| `updated`   | Post last modification date            | Yes  | No   |
+| `comments`  | If comment engine is setup, allow them | Yes  | No   |
+| `private`   | Build the post but do not reference it | Yes  | No   |
 
-  * †: mandatory fields
+  * †: Mandatory fields
 
 Not all the tags work on individual pages, as they do not require the
 chronological order, nor they have any comments, or tags, or they do not
@@ -58,7 +57,7 @@ The `author` represents the original author for a post.  If not used,
 it will default to the website author.
 
 If you choose an external service for comments, such as Disqus or
-TalkYard, you may enter the required script code in the `entry.html.js`
+TalkYard, you may enter the required script code in the `entry.html.j2`
 template.  This code goes at the end of the page.  The `comments` tag
 allow to load that code for a particular entry or to ignore it.
 
@@ -82,7 +81,6 @@ more tags will be included:
 |:-----------:|:---------------------------------------- |:----:|:----:|
 | `private`   | Build post/page but do not reference it  | Yes  | Yes  |
 | `language`  | Language for this particular content     | Yes  | Yes  |
-
 
 ### On the date format
 
@@ -116,7 +114,6 @@ following are also some valid formats:
   * `[HH[:MM[:SS]]] [TIMEZONE] YYYY/MM/DD`
   * `[TIMEZONE] YYYY-MM-DD [HH[:MM[:SS]]]`
 
-
 ### Text body
 
 It's just regular Markdown syntax with some loaded extensions, such as
@@ -146,18 +143,21 @@ year, month, date, and slug.  In that case you can add the link:
 
     This is [my other post](/posts/2020/03/11/my-other-post)
 
+#### Future versions improvements
 
-**NOTE**.
-In future versions, there will be an easy way to reference
-other internal posts and pages by writing:
+In future versions, there will be an easy way to reference other
+internal posts and pages by writing:
+
   * `this { linkpost file_name_of_post }{alt name}`
   * `this { linkpage file_name_of_post }{alt name}`
 
 or, links to categories or tags:
+
   * `this tag: { linktag tag-name }{alt name}`
   * `this cat: { linkcat cat-name }{alt name}`
 
 As well of including text from other files using:
+
   * `{ source media/files/lipsum.txt }`
   * `{ source media/files/data.c }`
 
