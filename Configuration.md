@@ -67,6 +67,7 @@ Default `config.yml` file:
     site_description: "This website is awesome."
     site_copyright: "CC BY-NC-ND 4.0"
     author: "Nameless Author"
+
     canonical_uri: "http://your-site-uri/"
     #base_uri: "blog/"
 
@@ -86,3 +87,14 @@ Default `config.yml` file:
 
     extra_dirs: ['media']
     ...
+
+
+**NOTE**.  In future versions, more options will be added, such as:
+
+  * `input`: Input language, `markdown` or `md`; and `reStructuredText`
+    or `rst`, `rest`; case insensitive.  This will affect the default
+    input entry, but every entry could override its value by specifying
+    so in the meta tags.  (After `reStructuredText` is implemented).
+
+  * `author`: Right now is just a string, but it will allow to enter a list of
+    `authors`, comma separated.  Same for entries author(s).
