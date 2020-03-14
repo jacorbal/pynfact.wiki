@@ -10,7 +10,7 @@ This variables are:
 
   * `site_copyright`: License of your content
 
-  * `aite_ author`: The author of the website.  Articles without the
+  * `site_ author`: The author of the website.  Articles without the
     `author` meta tag will default to this value
 
   * `canonical_uri`: The final address of your site in the WWW
@@ -66,7 +66,7 @@ Default `config.yml` file:
     site_name: "WEBSITE name"
     site_description: "This website is awesome."
     site_copyright: "CC BY-NC-ND 4.0"
-    author: "Nameless Author"
+    site_author: "Nameless Author"
 
     canonical_uri: "http://your-site-uri/"
     #base_uri: "blog/"
