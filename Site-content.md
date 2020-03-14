@@ -15,13 +15,11 @@ Pages
 -----
 
 Pages are stored in the directory `pages`, and also must have `.md`
-extension in order to be recognized by the parser.  The syntax is
-identical to the one of articles.  A link to a page will appear in the
-navigation bar by default, unless that feature is deactivated for that
-particular page.
-
-**NOTE.**  In future versions, pages will be stored in the directory
-`pages` to keep a simpler structure.
+extension in order to be recognized by the parser.  Everything with the
+pattern `pages/*.md` will be parsed; everything else will be ignored.
+The syntax is identical to the one of articles.  A link to a page will
+appear in the navigation bar by default, unless that feature is
+deactivated for that particular page.
 
 Format
 ------
