@@ -1,4 +1,3 @@
-
 Articles
 --------
 
@@ -12,18 +11,17 @@ you have your PynFact site working, you may want to rename to a
 different extension, so it will be ignored, and therefore, not parsed,
 in future builds.
 
-
 Pages
 -----
 
-Pages are stored in the root structure, and also must have `.md`
+Pages are stored in the directory `pages`, and also must have `.md`
 extension in order to be recognized by the parser.  The syntax is
-identical to the one of articles.
-
+identical to the one of articles.  A link to a page will appear in the
+navigation bar by default, unless that feature is deactivated for that
+particular page.
 
 **NOTE.**  In future versions, pages will be stored in the directory
 `pages` to keep a simpler structure.
-
 
 Format
 ------
@@ -46,18 +44,26 @@ could be:
 
 And for a page,
 
-    Title: Post title
+    Title: Page title
 
 
-    Here begins the *post*, in Markdown until the end of the file.
+    Here begins the *page*, in Markdown until the end of the file.
     Since the level-1 header `h1` is reserved for the title, all
     subsequent headers should begin in the second level.
 
+In case of not wanting a link to a page in the navigation bar, add the
+meta tag ``Nav: no``, or ``Navigation: no``.
+
+    Title: Page title
+    Navigation: no
+
+
+    Here begins the *post*, in Markdown until the end of the file.
+    This page **will not** appear in the navigation bar.
 
 Refer to the
 [Document syntax](https://github.com/jacorbal/pynfact/wiki/Document-syntax)
 page to learn more about the document format.
-
 
 Other static resources
 ----------------------
@@ -81,7 +87,7 @@ sub-tree within it, for example:
 
     media/
     ├── data/
-        ├── essays.tar.gz
+    │   ├── essays.tar.gz
     │   └── mybooks.txt
     ├── images/
     │   └── logo.png
