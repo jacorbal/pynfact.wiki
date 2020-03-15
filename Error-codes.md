@@ -16,7 +16,7 @@ Here's a description of each error, and the most likely solution:
 CLI error codes (`1x`)
 ----------------------
 
-  * **ERROR 11**: *Unable to build the website structure*
+  * **ERROR 11**: *Unable to initialize the website structure*
 
    It's not possible to create directories and files in the directory
    where the initializer has been invoked.  Check the permissions of the
