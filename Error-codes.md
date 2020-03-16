@@ -67,9 +67,9 @@ Server error codes (`6x`)
 
    The site has not being generated yet, so there's no deploy folder,
    typically `_build`.  Try to rebuild the static site by running
-   `pynfact build` before trying to serve again.
+   `pynfact --build` before trying to serve again.
 
-  * **ERROR 62**: *Address already in use*
+  * **ERROR 62**: *Address not valid or already in use*
 
    The address and port trying to be used, by default
    <http://localhost:4000>, is being use by another process.  Try
