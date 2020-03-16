@@ -30,7 +30,7 @@ Starting a new blog
 Choose name for your static weblog, for the sake of this examples, it'll
 be used `myblog`.  Run `pynfact` initializer by typing:
 
-    pynfact init myblog
+    pynfact --init=myblog
 
 A new folder named `myblog` will be created with the basic structure for
 the website.  Switch to it:
@@ -46,7 +46,7 @@ Right now, that's the only post.
 
 To generate the site, run:
 
-    pynfact build
+    pynfact --build
 
 Every article and page will be parsed, in this case, only the post
 `first_entry.md`.  A new folder named `_build` is created containing the
@@ -54,7 +54,7 @@ deployed static code.
 
 In order to preview the website:
 
-    pynfact serve
+    pynfact --serve=localhost [--port=4000]
 
 And use any browser at <http://localhost:4000/>
 
@@ -67,6 +67,4 @@ it, but also recommended to keep it as a template.  Just change the
 extension to something that is not `.md` so it won't be generated in
 future builds.
 
-
-(**NOTE:** The command line interface will change in future versions by the
-use of `argparse`)
+More help with: `pynfact --help`
