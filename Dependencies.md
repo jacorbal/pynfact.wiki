@@ -9,4 +9,6 @@ Dependency list:
   * **Jinja2**: A small but fast and easy to use stand-alone template
     engine written in pure Python
 
-All dependencies will be installed automatically when installing with `pip`.
+All dependencies will be installed automatically when installing with
+`pip`.  You'll have to install them manually if you use the code
+tarball instead of using `pip`.
