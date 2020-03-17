@@ -2,11 +2,11 @@ These error codes are referencing the exit status of the application
 after an abnormal termination.  The error codes are divided in the
 following categories:
 
-  1. Command line interface (`cli.main`)
+  1. Command line interface (`main`)
   2. Configuration problems (`Yamler`)
   3. Parser (`Mulang`)
   4. Builder (`Builder`)
-  5. File manager errors (`fileman.`)
+  5. File manager errors (`fileman`)
   6. Server (`Server`)
 
 An exit code equal to `0` means *Success!*
@@ -41,8 +41,18 @@ Configuration error codes (`2x`)
 Parsing error codes (`3x`)
 --------------------------
 
-  * There are no error codes for parsing operations, but this space is
-    reserved for that.
+* **ERROR 31**: *Missing or malformed title in "{filename}" metadata*
+
+The content of *{filename}* doesn't have a "title" meta tag, or it is
+malformed.  The title is required in every post or page.
+
+* **ERROR 32**: *Missing or malformed date in "{filename}" metadata*
+
+The content of *{filename}* doesn't have a "date" meta tag, or it is
+malformed.  Dates are required in posts, but not in pages.
+
+A malformed meta tag is written using diacritics or invalid characters.
+Key identifiers only accept characters in range `[A-Za-z0-9]`.
 
 Builder error codes (`4x`)
 --------------------------
@@ -57,7 +67,7 @@ Builder error codes (`4x`)
 File manager error codes (`5x`)
 -------------------------------
 
-  * There are no error codes for file operations, but this space is
+  * There are no error codes for file operations yet, but this space is
     reserved for that.
 
 Server error codes (`6x`)
