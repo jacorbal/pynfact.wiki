@@ -53,11 +53,11 @@ Key identifiers only accept characters in range `[A-Za-z0-9]`.  Also,
 if the value of the meta tag is a very long string written in multiple
 lines, all subsequent lines must be indented at least four characters.
 
-* **ERROR 33**: *Empty metadata title in "{filename}"*  
+* **ERROR 33**: *Empty title value in "{filename}" metadata*  
     The metadata tag for title exists, but it's empty.  This tag is
     mandatory for posts and pages and cannot be empty.
 
-* **ERROR 34**: *Empty or invalid metadata date in "{filename}"*  
+* **ERROR 34**: *Empty or invalid date value in "{filename}" metadata*  
     The metadata tag for date exists, but it's empty or is not a date.
     This tag is mandatory for posts and cannot be empty.
 
