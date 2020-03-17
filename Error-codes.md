@@ -51,8 +51,12 @@ malformed.  The title is required in every post or page.
 The content of *{filename}* doesn't have a "date" meta tag, or it is
 malformed.  Dates are required in posts, but not in pages.
 
-A malformed meta tag is written using diacritics or invalid characters.
-Key identifiers only accept characters in range `[A-Za-z0-9]`.
+A malformed meta tag is written using diacritics or invalid characters,
+or has a value that spans across multiple lines.
+
+Key identifiers only accept characters in range `[A-Za-z0-9]`.  Also,
+if the value of the meta tag is a very long string written in multiple
+lines, all subsequent lines must be indented at least four characters.
 
 Builder error codes (`4x`)
 --------------------------
