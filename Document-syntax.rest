@@ -24,7 +24,7 @@ document::
 
 and, for a **reStructuredText**, two options:
 
-#. Adding the title a another metainformation tag::
+#. Adding the title as another metainformation tag::
 
     :Title: Interesting title in English
     :Summary: Here I can type diacritics such as naïve
