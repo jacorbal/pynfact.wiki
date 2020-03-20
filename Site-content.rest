@@ -119,7 +119,7 @@ In reStructuredText::
     This page **will not** appear in the navigation bar.
 
 Remeber that all metainformation tags are case insensitive.
-Refer to :ref:`document-syntax` to learn more about the document format
+Refer to [[document syntax]] to learn more about the document format
 for pages and articles.
 
 Other static resources
