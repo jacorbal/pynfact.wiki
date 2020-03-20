@@ -2,18 +2,36 @@
 
 Both articles and pages use the same syntax and structure, although the
 pages will ignore some tags that are useless outside the chronological
-post definition.  Those will be ignored.
+post definition.
 
-Tags referring to text also may be declared with Markdown syntax.  Since
-the title is used to create the post/page slug, it's a mandatory
+Since the title is used to create the post/page slug, it's a mandatory
 requirement, and in posts but not in pages, the date is also mandatory,
 for the tree structure of the website depends on the date.
 
-A simple example of meta information could be:
+A simple example of meta information could be, for a **Markdown** document:
 
     Title: Interesting post in English
     Summary: Here I can type diacritics such as _naïve_
     Date: Wed 11 Mar 2020 11:11:11 AM UTC
+
+and, for a **reStructuredText**, two options:
+
+  1. Adding the title a another metainformation tag:
+
+    :Title: Interesting title in English
+    :Summary: Here I can type diacritics such as naïve
+    :Date: Wed 11 Mar 2020 11:11:11 AM UTC
+
+  2. Or, making the title in reStructuredText before the other meta tags:
+
+    Interesting title in English
+    ============================
+
+    :Summary: Here I can type diacritics such as naïve
+    :Date: Wed 11 Mar 2020 11:11:11 AM UTC
+
+All tags are case insensitive.
+
 
 #### List of meta tags
 
@@ -36,12 +54,12 @@ Tags are case insensitive.
 
 ##### Aliases
 
-|    Tags     |    Aliases     |
-|:-----------:|:--------------:|
-| ``summary`` | ``subtitle``   |
-| ``date``    | ``created``    |
-| ``updated`` | ``modified``   |
-| ``nav``     | ``navigation`` |
+|   Tags    |       Aliases       |
+|:---------:|:-------------------:|
+| `summary` | `subtitle`          |
+| `date`    | `created`, `ctime`  |
+| `updated` | `modified`, `mtime` |
+| `nav`     | `navigation`        |
 
 
 Not all the tags work on individual pages, as they do not require the
@@ -131,23 +149,43 @@ To learn about Markdown syntax elements, see:
   * [Markdown Syntax Guide][mdownref1]
   * [Markdown Cheat Sheet][mdownref2]
 
+To learn about reStructuredText elements, visit:
+
+* [Quick reStructuredText][rstref1]
+* [reStructuredText Markup Specification][rstref2]
 
 ### Internal links
 
 To reference a resource (file, image,...) on the website, just use write
 in markdown the link, noting that the root of the website is `/`.   For
-example, to make a link to a PDF file in `/media/pdfs/document1.pdf`,
+example, to make a link to a PDF file in `/media/pdfs/document1.pdf`, in
+**Markdown**:
 
     This is the [link](/media/pdfs/document1.pdf)
 
-or, to include an image
+and, in **restructuredtext**::
+
+    This is the `link </media/pdfs/document1.pdf>`_
+
+or, to include an image in **Markdown**:
 
     ![This is a logo](/media/images/logo.png)
+
+and, in **restructuredtext**:
+
+    My image |logo| is here
+
+    .. |logo| image:: /media/images/logo.png
+
+But those are just some minimal examples.  Both Markdown and
+reStructuredText have a lot of different configurations and variations.
+Read the syntax guides for those markup languages.
 
 Currently there's no way to reference another post, unless you know the
 year, month, date, and slug.  In that case you can add the link:
 
-    This is [my other post](/posts/2020/03/11/my-other-post)
+    Markdown: [my other post](/posts/2020/03/11/my-other-post)
+    reStructuredText: `my other post </posts/2020/03/11/my-other-post>`_
 
 #### Future versions improvements
 
@@ -168,4 +206,6 @@ As well of including text from other files using:
   * `{ source media/files/data.c }`
 
 [mdownref1]: https://sourceforge.net/p/digitalsign/wiki/markdown_syntax/
-[mdownref2]: https://www.markdownguide.org/cheat-sheet/ 
+[mdownref2]: https://www.markdownguide.org/cheat-sheet/
+[rstref1]: https://docutils.sourceforge.io/docs/user/rst/quickref.html
+[rstref2]: https://docutils.sourceforge.io/docs/ref/rst/restructuredtext.html
