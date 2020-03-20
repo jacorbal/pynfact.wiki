@@ -2,12 +2,14 @@
 
 Dependency list:
 
-  * **PyYAML**: YAML parser and emitter for Python
+  * **docutils**: Python Documentation Utilities
   * **Markdown**: Python implementation of Markdown
-  * **Unidecode**: ASCII transliterations of Unicode text
   * **feedgen**: Feed Generator (Atom, RSS, Podcasts)
+  * **python-dateutil**: Extensions to the standard Python datetime module
   * **Jinja2**: A small but fast and easy to use stand-alone template
     engine written in pure Python
+  * **PyYAML**: YAML parser and emitter for Python
+  * **Unidecode**: ASCII transliterations of Unicode text
 
 All dependencies will be installed automatically when installing with
 `pip`.  You'll have to install them manually if you use the code
