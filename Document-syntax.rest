@@ -134,8 +134,6 @@ referencing it from a blog post, and only from that post.
     +---------------+------------------------------------------+------+------+
     | Meta tag      | Description                              | Post | Page |
     +===============+==========================================+======+======+
-    | ``private``   | Build post/page but do not reference it  | Yes  | Yes  |
-    +---------------+------------------------------------------+------+------+
     | ``language``  | Language for this particular content     | Yes  | Yes  |
     +---------------+------------------------------------------+------+------+
     | ``slug``      | Slug of the post/page defined by user    | Yes  | Yes  |
